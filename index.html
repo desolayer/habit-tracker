@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Трекер привычек</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Трекер привычек</h1>
+  </header>
+
+  <main>
+    <section id="stats">
+      <div class="stat-card">
+        <div class="stat-value" id="streak-count">0</div>
+        <div class="stat-label">Streak, дней подряд</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-value" id="today-percent">0%</div>
+        <div class="stat-label">Выполнено сегодня</div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="today-progress"></div>
+        </div>
+      </div>
+
+      <div class="stat-card stat-card--wide">
+        <div class="stat-label">Последние 30 дней</div>
+        <div class="heatmap-grid" id="heatmap-grid"></div>
+        <div class="heatmap-legend">
+          <span>0%</span>
+          <div class="heatmap-cell" data-level="0"></div>
+          <div class="heatmap-cell" data-level="1"></div>
+          <div class="heatmap-cell" data-level="2"></div>
+          <div class="heatmap-cell" data-level="3"></div>
+          <span>100%</span>
+        </div>
+      </div>
+    </section>
+
+    <ul id="habits-list"></ul>
+
+    <form id="habit-form">
+      <input type="text" id="habit-input" placeholder="Новая привычка" required>
+      <button type="submit">Добавить</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
